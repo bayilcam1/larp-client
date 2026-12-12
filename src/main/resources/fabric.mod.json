@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "larpclient",
+  "version": "${version}",
+  "name": "Larp Client",
+  "description": "1.16.5 Fabric: Viewmodel, Old Swing Animations, Old Animations, Trails, Custom Sky ve parca secimli Pack Hub.",
+  "authors": ["skummelt"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.larpclient.LarpClient"
+    ]
+  },
+  "mixins": [
+    "larpclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.16.5"
+  }
+}

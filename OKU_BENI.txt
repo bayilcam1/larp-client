@@ -1,0 +1,12 @@
+Larp Client 1.16.5 Fabric v3 (Temiz Paket - .bat icermez)
+=========================================================
+1. Bu zipi bos bir klasore cikar.
+2. Klasorun adres cubuguna cmd yazip Enter'a bas ve calistir:
+   gradle build
+3. Olusan .jar dosyasini build\libs icinden alip .minecraft\mods klasorune at.
+4. Yeni eklenenler:
+   - Trails (TrailManager.java): Yururken arkanda solan 3D renkli iz cizer.
+     Right Shift menusunden Kirmizi / Mor / Turkuaz / Beyaz secilebilir.
+   - Custom Sky (WorldRendererSkyMixin.java + ClientWorldTimeMixin.java):
+     Gokyuzu rengini ve dunya saatini degistirir (Mor Gece, Kizil Gunbatimi, Siyah Uzay, Buz Mavisi).
+   - Pack Hub, Viewmodel, Old Swing Animations, Old Animations ve FPS Boost dahildir.
