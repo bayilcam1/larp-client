@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "dropmod",
+  "version": "1.21.4",
+  "name": "herseyiat-1.21.4",
+  "description": "Sandigin yanindaki babapro butonuyla sandiktaki her seyi tek seferde yere atar. Envanterine dokunmaz. (1.21.4)",
+  "authors": [
+    "mertc"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.dropmod.DropModClient"
+    ]
+  },
+  "mixins": [
+    "dropmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}

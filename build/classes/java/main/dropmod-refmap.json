@@ -1,0 +1,20 @@
+{
+  "mappings": {
+    "com/dropmod/mixin/HandledScreenMixin": {
+      "init": "Lnet/minecraft/class_465;method_25426()V"
+    },
+    "com/dropmod/mixin/MixinCommandCapture": {
+      "sendChatCommand": "Lnet/minecraft/class_634;method_45730(Ljava/lang/String;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/dropmod/mixin/HandledScreenMixin": {
+        "init": "Lnet/minecraft/class_465;method_25426()V"
+      },
+      "com/dropmod/mixin/MixinCommandCapture": {
+        "sendChatCommand": "Lnet/minecraft/class_634;method_45730(Ljava/lang/String;)V"
+      }
+    }
+  }
+}

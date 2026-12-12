@@ -1,0 +1,5 @@
+v1	named	intermediary
+FIELD	com/dropmod/mixin/HandledScreenMixin	I	x	field_2776
+FIELD	com/dropmod/mixin/HandledScreenMixin	I	y	field_2800
+FIELD	com/dropmod/mixin/HandledScreenMixin	I	backgroundWidth	field_2792
+METHOD	com/dropmod/mixin/HandledScreenMixin	()Lnet/minecraft/screen/ScreenHandler;	getScreenHandler	method_17577
